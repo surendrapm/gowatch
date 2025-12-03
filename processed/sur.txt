@@ -1,0 +1,6 @@
+ERROR Line number 0
+INFO Line number 1
+INFO Line number 2
+INFO Line number 3
+INFO Line number 4
+WARNING Line number 5

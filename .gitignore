@@ -1,0 +1,6 @@
+# binaries
+dir_watcher
+*.exe
+
+# Go build cache
+go.sum

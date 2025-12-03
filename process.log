@@ -1,0 +1,4 @@
+[Worker 0] processed: watch/sur.txt {117 bytes}
+[Worker 1] processed: watch/fir.go {14 bytes}
+[Worker 2] processed: watch/fir.txt {30 bytes}
+[Worker 0] processed: watch/test.txt {0 bytes}
